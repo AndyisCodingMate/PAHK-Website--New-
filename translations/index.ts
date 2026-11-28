@@ -319,25 +319,6 @@ export const translations: Translations = {
           "We are proficient in marketing generic pesticides, fertiliser raw materials, speciality agrochemicals and industrial speciality chemicals. Our team also develop markets for a range of proprietary agrochemicals and seek national distributors for these products.",
         ],
       },
-      journey: {
-        title: "Our Journey",
-        subtitle: "Key moments in the growth and expansion of Pacific Agriscience",
-        milestones: [
-          {
-            year: 1998,
-            event: "Pacific Agriscience Pte Ltd was established in Singapore",
-          },
-          {
-            year: 2001,
-            event: "Pacific Agriscience Pty Ltd was established in Australia",
-          },
-          {
-            year: 2019,
-            event:
-              "Pacific Agriscience Hong Kong Company Limited was formed to handle the trading business of the company",
-          },
-        ],
-      },
       sourcing: {
         title: "Our Sourcing Excellence",
         subtitle: "Transforming sourcing challenges into opportunities for our clients.",
